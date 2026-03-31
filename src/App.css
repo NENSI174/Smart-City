@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.tab {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.tab button {
+  width: 50%;
+  padding: 8px;
+  border: none;
+  cursor: pointer;
+  background: #ddd;
+}
+
+.tab .active {
+  background: #4caf50;
+  color: white;
+}
+
+input {
+  width: 100%;
+  padding: 7px;
+  margin: 6px 0;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  background: #2196f3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}

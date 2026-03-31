@@ -1,0 +1,53 @@
+{
+  "compilerOptions": {
+    /* Language */
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM"],
+
+    /* JSX Support */
+    "jsx": "react-jsx",
+
+    /* Module */
+    "module": "CommonJS",
+    "moduleResolution": "node",
+
+    /* Project structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "baseUrl": "./src",
+
+    /* Path alias */
+    "paths": {
+      "@config/*": ["config/*"],
+      "@controllers/*": ["controllers/*"],
+      "@services/*": ["services/*"],
+      "@routes/*": ["routes/*"],
+      "@middleware/*": ["middleware/*"],
+      "@utils/*": ["utils/*"]
+    },
+
+    /* Types */
+    "types": ["node", "react", "react-dom"],
+
+    /* Interoperability */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "noEmit": false,
+    "resolveJsonModule": true,
+
+    /* Strictness */
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Debugging */
+    "sourceMap": true,
+
+    /* Performance */
+    "incremental": true
+   
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
